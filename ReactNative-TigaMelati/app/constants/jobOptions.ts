@@ -1,0 +1,20 @@
+// app/constants/jobOptions.ts
+export const pekerjaanOrangTuaOptions = [
+  { label: 'Manufaktur, Produksi, & Perburuhan', value: 'manufaktur, produksi, perburuhan' },
+  { label: 'Ritel & Perdagangan', value: 'ritel perdagangan' },
+  { label: 'Teknik & Keterampilan Vokasional', value: 'teknik keterampilan vokasional' },
+  { label: 'Transportasi & Logistik', value: 'transportasi & logistik' },
+  { label: 'Pertanian, Perkebunan, & Perikanan', value: 'pertanian, perkebunan, perikanan' },
+  { label: 'Jasa & Layanan Umum', value: 'jasa, layanan umum' },
+  { label: 'Perhotelan, Makanan, & Minuman', value: 'perhotelan, makanan & minuman' },
+  { label: 'Kesehatan & Medis', value: 'kesehatan & medis' },
+  { label: 'Administrasi & Operasional Kantor', value: 'administrasi & operasional kantor' },
+  { label: 'Teknologi Informasi', value: 'teknologi informasi' },
+  { label: 'Pemasaran & Penjualan', value: 'pemasaran & penjualan' },
+  { label: 'Akuntansi & Keuangan', value: 'akuntansi, keuangan' },
+  { label: 'Pendidikan & Pelatihan', value: 'pendidikan, pelatihan' },
+  { label: 'Desain & Kreatif', value: 'desain kreatif' },
+  { label: 'Pemerintahan & Layanan Publik', value: 'pemerintahan, layanan publik' },
+  { label: 'Hukum & Kepatuhan', value: 'hukum, kepatuhan' },
+  { label: 'Lainnya', value: 'lainnya' },
+];
